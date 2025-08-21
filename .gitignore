@@ -1,2 +1,11 @@
 .env
 node_modules/
+
+# Credenciales y archivos sensibles
+firebase-credentials.json
+*.json
+.env
+.env.local
+.env.production
+keys/
+credentials/
